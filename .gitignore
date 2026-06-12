@@ -1,0 +1,16 @@
+build/
+build-*/
+*.log
+
+# Local dependency/cache fallbacks and generated artifacts.
+third_party/
+
+# Learning notes and chapter-by-chapter practice code are not part of this public repo.
+Ch/
+docs/
+plan.md
+AGENTS.md
+
+# Editor-local state.
+.idea/
+.vscode/
